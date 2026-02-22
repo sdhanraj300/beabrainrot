@@ -6,3 +6,7 @@
 /*.rbxl.lock
 
 sourcemap.json
+
+# OS files
+.DS_Store
+**/.DS_Store
